@@ -55,4 +55,24 @@ Transform your ideas into custom Lightning apps that extend CRM workflows direct
 - [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/)
 - [Salesforce CLI Plugin Development Guide](https://developer.salesforce.com/docs/platform/salesforce-cli-plugin/guide/conceptual-overview.html)
 - [Salesforce VS Code Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
+What the project is
+OrbitFleet is a platform for a company that rents IT hardware (laptops, servers, network gear) to other businesses and sends technicians to maintain it. It runs on Salesforce, so you build the whole business on the platform instead of a toy app.
 
+What a customer's journey looks like
+
+A customer company logs into the portal and browses equipment models.
+They book units for a date range, which creates a Rental Order with line items.
+The system checks availability, calculates the total, and reserves the units.
+They pay through the payment gateway, and a Payment record tracks it.
+If a unit breaks, they raise a Maintenance case, and the system schedules a Service Visit with a technician.
+A nightly job flags overdue rentals and sends reminders.
+
+What each part teaches you
+
+Part	You learn
+Data model	Relationships, roll-ups, record types, security and sharing
+Automation	Flows vs Apex triggers, handler pattern, bulkification
+Async Apex	Batch for overdue rentals, Queueable for payment status, scheduling
+UI layer	LWC for agents (booking, search), the Experience Cloud portal for customers
+Integration	REST callouts, Named Credentials, mocks, retries, error logging
+CI/CD	Git workflow, validating and deploying through environments
