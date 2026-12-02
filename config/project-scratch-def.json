@@ -1,0 +1,16 @@
+{
+  "orgName": "OrbitFleet Dev",
+  "edition": "Developer",
+  "features": ["EnableSetPasswordInApi","Communities", "ServiceCloud"],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+     "communitiesSettings": { 
+      "enableNetworksEnabled": true 
+    },
+    "mobileSettings": {
+      "enableS1EncryptedStoragePref2": false
+    }
+  }
+}
